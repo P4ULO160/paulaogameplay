@@ -1,0 +1,112 @@
+/* Definir fundo do site com cores relacionadas ao Minecraft */
+body {
+    background-color: #87CEEB; /* Cor de céu claro */
+    font-family: 'Minecraft', sans-serif; /* Usando uma fonte pixelizada do estilo Minecraft */
+}
+
+/* Importar a fonte estilo Minecraft (Pixel) */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* Cabeçalho */
+header {
+    background-color: #228B22; /* Cor de grama no Minecraft */
+    background-image: url('https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/97/Grass_block_sides.png'); /* Usar uma textura de bloco de grama */
+    background-size: cover;
+    color: white;
+}
+
+/* Navegação */
+.nav-link {
+    color: #fff !important;
+    font-family: 'Press Start 2P', cursive; /* Fonte pixelizada */
+}
+
+.nav-link:hover {
+    color: #ff6f00;
+}
+
+/* Estilo do botão "A + / A -" */
+.menu-acessibilidade button {
+    background-color: #d95406;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.menu-acessibilidade button:hover {
+    background-color: #ff6f00;
+}
+
+/* Estilo da seção de início */
+.inicio-fundo {
+    background-color: #6b8e23; /* Cor verde de grama */
+    background-image: url('https://static.wikia.nocookie.net/minecraft_gamepedia/images/9/97/Grass_block_sides.png');
+    background-size: cover;
+    color: white;
+    padding: 5rem;
+}
+
+.inicio-fundo h1 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 3rem;
+}
+
+/* Seção de "Tropicália" */
+.secao-tropicalia {
+    background-color: #2e8b57; /* Cor de floresta */
+    padding: 4rem;
+    border-radius: 10px;
+}
+
+.secao-tropicalia h2 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 2rem;
+}
+
+/* Formatação das imagens */
+img.img-fluid {
+    border: 5px solid #fff; /* Borda branca ao estilo Minecraft */
+}
+
+/* Galeria */
+.fundo-galeria {
+    background-color: #2e8b57;
+    padding: 2rem;
+    border-radius: 15px;
+}
+
+.fundo-galeria .row img {
+    border: 3px solid #fff;
+}
+
+/* Estilo do formulário */
+.formulario {
+    background-color: #f0e68c; /* Cor amarela, como areia no Minecraft */
+    padding: 3rem;
+    border-radius: 15px;
+}
+
+.form-control {
+    border: 2px solid #3e4d5d;
+}
+
+.form-control:focus {
+    border-color: #8b0000;
+}
+
+/* Rodapé */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    font-family: 'Press Start 2P', cursive;
+}
+
+footer i {
+    font-size: 2rem;
+    margin-right: 1rem;
+    color: #ffd700;
+}
+
+footer i:hover {
+    color: #ff4500;
+}
